@@ -1,0 +1,41 @@
+{
+  "name": "todo-server",
+  "version": "1.0.0",
+  "description": "Backend server for a To-Do application using Node.js, Express, PostgreSQL, and Prisma ORM",
+  "main": "server/index.js",
+  "scripts": {
+    "dev": "nodemon server/index.js",
+    "start": "node server/index.js",
+    "prisma": "prisma",
+    "migrate": "prisma migrate dev",
+    "generate": "prisma generate",
+    "studio": "prisma studio",
+    "build": "echo 'No build step defined'",
+    "lint": "echo 'No lint step defined'",
+    "test": "echo 'No test framework configured yet'"
+  },
+  "keywords": [
+    "todo",
+    "express",
+    "nodejs",
+    "postgresql",
+    "prisma",
+    "backend"
+  ],
+  "author": "Ajay Gautam",
+  "license": "ISC",
+  "dependencies": {
+    "@prisma/client": "^5.10.1",
+    "body-parser": "^1.20.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.1",
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10",
+    "prisma": "^5.10.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
