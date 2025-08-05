@@ -37,6 +37,7 @@ app.put('/api/todos/:id', async (req, res) => {
 
 // Delete todo
 app.delete('/api/todos/:id', async (req, res) => {
+  console.log("hello")
   const { id } = req.params;
   await prisma.todo.delete({ where: { id: parseInt(id) } });
   res.json({ success: true });
